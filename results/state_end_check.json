@@ -1,0 +1,11 @@
+{
+ "n_episodes": 337,
+ "obs_mean_spread_weeks": 5.69,
+ "obs_median_spread_weeks": 4.0,
+ "null_mean_spread_weeks": 5.43,
+ "null_q95_spread_weeks": 5.72,
+ "perm_p_spread": 0.0845771144278607,
+ "mean_wi_minus_tx_weeks": -1.12,
+ "share_wi_later_than_tx": 0.326,
+ "share_wi_earlier_than_tx": 0.392
+}

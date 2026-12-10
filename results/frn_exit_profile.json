@@ -1,0 +1,205 @@
+{
+ "n_products": 28,
+ "median_end_spread_days": 2.0,
+ "share_spread_le7": 1.0,
+ "median_final_over_peak": 0.6746820848272066,
+ "share_final_over_peak_ge05": 0.7857142857142857,
+ "rows": [
+  {
+   "product": 4,
+   "stores": 98,
+   "life_days": 71,
+   "end_spread_days": 7,
+   "final_week_over_peak": 0.6741328470986372
+  },
+  {
+   "product": 8,
+   "stores": 205,
+   "life_days": 84,
+   "end_spread_days": 3,
+   "final_week_over_peak": 0.6746820848272066
+  },
+  {
+   "product": 20,
+   "stores": 425,
+   "life_days": 134,
+   "end_spread_days": 3,
+   "final_week_over_peak": 0.9078316855464248
+  },
+  {
+   "product": 31,
+   "stores": 23,
+   "life_days": 61,
+   "end_spread_days": 0,
+   "final_week_over_peak": 0.8656150335672894
+  },
+  {
+   "product": 140,
+   "stores": 46,
+   "life_days": 106,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.7621894547467399
+  },
+  {
+   "product": 143,
+   "stores": 171,
+   "life_days": 156,
+   "end_spread_days": 5,
+   "final_week_over_peak": 0.1976769264427842
+  },
+  {
+   "product": 166,
+   "stores": 123,
+   "life_days": 112,
+   "end_spread_days": 2,
+   "final_week_over_peak": 0.5747717128669423
+  },
+  {
+   "product": 232,
+   "stores": 220,
+   "life_days": 58,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.7465712433225162
+  },
+  {
+   "product": 318,
+   "stores": 21,
+   "life_days": 129,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.9510120582381599
+  },
+  {
+   "product": 335,
+   "stores": 50,
+   "life_days": 145,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.6844040960685143
+  },
+  {
+   "product": 372,
+   "stores": 117,
+   "life_days": 80,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.8836684980612741
+  },
+  {
+   "product": 422,
+   "stores": 63,
+   "life_days": 171,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.6312351229096234
+  },
+  {
+   "product": 438,
+   "stores": 20,
+   "life_days": 75,
+   "end_spread_days": 2,
+   "final_week_over_peak": 0.4834468842267863
+  },
+  {
+   "product": 445,
+   "stores": 23,
+   "life_days": 56,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.6058331736813777
+  },
+  {
+   "product": 467,
+   "stores": 92,
+   "life_days": 73,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.5692174695008504
+  },
+  {
+   "product": 472,
+   "stores": 83,
+   "life_days": 130,
+   "end_spread_days": 6,
+   "final_week_over_peak": 0.388138762249017
+  },
+  {
+   "product": 477,
+   "stores": 25,
+   "life_days": 182,
+   "end_spread_days": 3,
+   "final_week_over_peak": 0.612789114158288
+  },
+  {
+   "product": 480,
+   "stores": 87,
+   "life_days": 74,
+   "end_spread_days": 2,
+   "final_week_over_peak": 0.8637022228504818
+  },
+  {
+   "product": 481,
+   "stores": 76,
+   "life_days": 74,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.7634861661854507
+  },
+  {
+   "product": 485,
+   "stores": 119,
+   "life_days": 88,
+   "end_spread_days": 0,
+   "final_week_over_peak": NaN
+  },
+  {
+   "product": 487,
+   "stores": 94,
+   "life_days": 94,
+   "end_spread_days": 0,
+   "final_week_over_peak": 0.8261242511550698
+  },
+  {
+   "product": 496,
+   "stores": 146,
+   "life_days": 208,
+   "end_spread_days": 4,
+   "final_week_over_peak": 0.18973284913510385
+  },
+  {
+   "product": 515,
+   "stores": 225,
+   "life_days": 85,
+   "end_spread_days": 1,
+   "final_week_over_peak": 0.7289439268531756
+  },
+  {
+   "product": 518,
+   "stores": 138,
+   "life_days": 120,
+   "end_spread_days": 2,
+   "final_week_over_peak": 0.5702006714222089
+  },
+  {
+   "product": 529,
+   "stores": 20,
+   "life_days": 56,
+   "end_spread_days": 3,
+   "final_week_over_peak": 0.7380304433646948
+  },
+  {
+   "product": 541,
+   "stores": 87,
+   "life_days": 95,
+   "end_spread_days": 2,
+   "final_week_over_peak": 0.7969614828444924
+  },
+  {
+   "product": 555,
+   "stores": 167,
+   "life_days": 86,
+   "end_spread_days": 5,
+   "final_week_over_peak": 0.5538880873262282
+  },
+  {
+   "product": 563,
+   "stores": 65,
+   "life_days": 167,
+   "end_spread_days": 3,
+   "final_week_over_peak": 0.22161348715554782
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "late_items": {
+  "FOODS_1_044": "2014-03-14",
+  "FOODS_1_055": "2014-02-21",
+  "FOODS_1_104": "2014-01-03",
+  "FOODS_1_180": "2014-02-21",
+  "FOODS_3_069": "2014-01-03",
+  "FOODS_3_095": "2014-01-31",
+  "HOUSEHOLD_1_119": "2014-02-14",
+  "HOUSEHOLD_1_136": "2014-02-21",
+  "HOUSEHOLD_1_145": "2014-03-07",
+  "HOUSEHOLD_1_533": "2014-02-14",
+  "HOUSEHOLD_2_108": "2014-02-28"
+ },
+ "affected": [
+  {
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "start": "2014-01-04",
+   "screened_items": [
+    "FOODS_1_044",
+    "FOODS_1_055",
+    "FOODS_1_180"
+   ]
+  },
+  {
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "start": "2014-01-25",
+   "screened_items": [
+    "FOODS_3_095"
+   ]
+  },
+  {
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "start": "2014-01-11",
+   "screened_items": [
+    "FOODS_3_095"
+   ]
+  },
+  {
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "start": "2014-01-11",
+   "screened_items": [
+    "FOODS_3_095"
+   ]
+  },
+  {
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "start": "2014-01-04",
+   "screened_items": [
+    "FOODS_3_095"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "start": "2014-01-04",
+   "screened_items": [
+    "HOUSEHOLD_1_119",
+    "HOUSEHOLD_1_136",
+    "HOUSEHOLD_1_145",
+    "HOUSEHOLD_1_533"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "start": "2014-01-04",
+   "screened_items": [
+    "HOUSEHOLD_1_119",
+    "HOUSEHOLD_1_136",
+    "HOUSEHOLD_1_145",
+    "HOUSEHOLD_1_533"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "start": "2014-01-04",
+   "screened_items": [
+    "HOUSEHOLD_1_119",
+    "HOUSEHOLD_1_136",
+    "HOUSEHOLD_1_145",
+    "HOUSEHOLD_1_533"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "start": "2014-02-01",
+   "screened_items": [
+    "HOUSEHOLD_2_108"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "start": "2014-02-01",
+   "screened_items": [
+    "HOUSEHOLD_2_108"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "start": "2014-01-11",
+   "screened_items": [
+    "HOUSEHOLD_2_108"
+   ]
+  },
+  {
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "start": "2014-02-08",
+   "screened_items": [
+    "HOUSEHOLD_2_108"
+   ]
+  }
+ ],
+ "n_late_items": 11,
+ "n_affected": 12,
+ "all": {
+  "base": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 61.6,
+   "share_CALT": 83.5,
+   "share_EI": 84.1,
+   "share_IM": 85.1,
+   "share_PM": 85.5,
+   "share_PMP": 85.5,
+   "share_TSB": 85.2,
+   "share_TSBT": 85.9,
+   "pm_minus_IM": [
+    0.4,
+    -0.65,
+    1.18
+   ],
+   "wilcoxon_p_IM": 0.86,
+   "pm_minus_EI": [
+    1.37,
+    -0.14,
+    2.55
+   ],
+   "wilcoxon_p_EI": 0.00056,
+   "pm_minus_TSBT": [
+    -0.46,
+    -2.39,
+    0.86
+   ],
+   "wilcoxon_p_TSBT": 0.2,
+   "pm_minus_CALT": [
+    2.0,
+    0.35,
+    3.3
+   ],
+   "wilcoxon_p_CALT": 0.11
+  },
+  "lowmargin": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 59.8,
+   "share_CALT": 79.4,
+   "share_EI": 80.0,
+   "share_IM": 81.4,
+   "share_PM": 82.0,
+   "share_PMP": 82.0,
+   "share_TSB": 82.0,
+   "share_TSBT": 82.6,
+   "pm_minus_IM": [
+    0.61,
+    -0.59,
+    1.49
+   ],
+   "wilcoxon_p_IM": 0.79,
+   "pm_minus_EI": [
+    1.99,
+    0.35,
+    3.29
+   ],
+   "wilcoxon_p_EI": 1.3e-05,
+   "pm_minus_TSBT": [
+    -0.53,
+    -2.8,
+    0.94
+   ],
+   "wilcoxon_p_TSBT": 0.29,
+   "pm_minus_CALT": [
+    2.65,
+    0.85,
+    4.09
+   ],
+   "wilcoxon_p_CALT": 0.085
+  },
+  "highmargin": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 62.8,
+   "share_CALT": 85.9,
+   "share_EI": 86.6,
+   "share_IM": 87.4,
+   "share_PM": 87.7,
+   "share_PMP": 87.7,
+   "share_TSB": 87.3,
+   "share_TSBT": 88.2,
+   "pm_minus_IM": [
+    0.26,
+    -0.69,
+    0.96
+   ],
+   "wilcoxon_p_IM": 0.79,
+   "pm_minus_EI": [
+    1.05,
+    -0.33,
+    2.12
+   ],
+   "wilcoxon_p_EI": 0.0086,
+   "pm_minus_TSBT": [
+    -0.52,
+    -2.25,
+    0.73
+   ],
+   "wilcoxon_p_TSBT": 0.022,
+   "pm_minus_CALT": [
+    1.84,
+    0.3,
+    3.09
+   ],
+   "wilcoxon_p_CALT": 0.07
+  },
+  "nosalvage": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 60.8,
+   "share_CALT": 81.0,
+   "share_EI": 81.8,
+   "share_IM": 83.1,
+   "share_PM": 83.7,
+   "share_PMP": 83.7,
+   "share_TSB": 83.3,
+   "share_TSBT": 84.0,
+   "pm_minus_IM": [
+    0.54,
+    -0.6,
+    1.36
+   ],
+   "wilcoxon_p_IM": 0.8,
+   "pm_minus_EI": [
+    1.83,
+    0.21,
+    3.09
+   ],
+   "wilcoxon_p_EI": 1.2e-05,
+   "pm_minus_TSBT": [
+    -0.34,
+    -2.49,
+    1.04
+   ],
+   "wilcoxon_p_TSBT": 0.44,
+   "pm_minus_CALT": [
+    2.61,
+    0.85,
+    3.98
+   ],
+   "wilcoxon_p_CALT": 0.13
+  },
+  "lead1": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 45.4,
+   "share_CALT": 59.8,
+   "share_EI": 60.7,
+   "share_IM": 60.4,
+   "share_PM": 58.4,
+   "share_PMP": 58.4,
+   "share_TSB": 55.6,
+   "share_TSBT": 58.6,
+   "pm_minus_IM": [
+    -2.05,
+    -2.88,
+    -0.95
+   ],
+   "wilcoxon_p_IM": 0.00043,
+   "pm_minus_EI": [
+    -2.25,
+    -3.36,
+    -0.75
+   ],
+   "wilcoxon_p_EI": 0.014,
+   "pm_minus_TSBT": [
+    -0.19,
+    -1.81,
+    1.88
+   ],
+   "wilcoxon_p_TSBT": 0.35,
+   "pm_minus_CALT": [
+    -1.37,
+    -2.71,
+    0.31
+   ],
+   "wilcoxon_p_CALT": 0.00085
+  },
+  "lead1aware": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 45.4,
+   "share_CALT": 59.8,
+   "share_EI": 75.3,
+   "share_IM": 76.5,
+   "share_PM": 76.0,
+   "share_PMP": 76.0,
+   "share_TSB": 75.6,
+   "share_TSBT": 76.2,
+   "pm_minus_IM": [
+    -0.46,
+    -0.96,
+    0.1
+   ],
+   "wilcoxon_p_IM": 0.72,
+   "pm_minus_EI": [
+    0.7,
+    0.08,
+    1.26
+   ],
+   "wilcoxon_p_EI": 0.0003,
+   "pm_minus_TSBT": [
+    -0.13,
+    -1.31,
+    0.81
+   ],
+   "wilcoxon_p_TSBT": 0.032,
+   "pm_minus_CALT": [
+    16.27,
+    12.94,
+    18.39
+   ],
+   "wilcoxon_p_CALT": 1.8e-14
+  },
+  "daily": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 64.3,
+   "share_CALT": 89.5,
+   "share_EI": 89.5,
+   "share_IM": 88.4,
+   "share_PM": 88.7,
+   "share_TSB": 92.0,
+   "share_TSBT": 92.5,
+   "pm_minus_IM": [
+    0.29,
+    -0.21,
+    0.71
+   ],
+   "wilcoxon_p_IM": 0.26,
+   "pm_minus_EI": [
+    -0.79,
+    -1.08,
+    -0.49
+   ],
+   "wilcoxon_p_EI": 0.047,
+   "pm_minus_TSBT": [
+    -3.81,
+    -5.54,
+    -2.53
+   ],
+   "wilcoxon_p_TSBT": 6.6e-14,
+   "pm_minus_CALT": [
+    -0.78,
+    -1.26,
+    -0.3
+   ],
+   "wilcoxon_p_CALT": 0.041
+  },
+  "dailyperish": {
+   "seasons": 148,
+   "items": 76,
+   "share_CAL": 18.4,
+   "share_CALT": 20.4,
+   "share_EI": 21.2,
+   "share_IM": 19.2,
+   "share_PM": 18.7,
+   "share_TSB": 16.3,
+   "share_TSBT": 23.7,
+   "pm_minus_IM": [
+    -0.51,
+    -1.73,
+    0.96
+   ],
+   "wilcoxon_p_IM": 0.26,
+   "pm_minus_EI": [
+    -2.5,
+    -5.36,
+    1.62
+   ],
+   "wilcoxon_p_EI": 0.17,
+   "pm_minus_TSBT": [
+    -5.06,
+    -9.44,
+    1.43
+   ],
+   "wilcoxon_p_TSBT": 0.24,
+   "pm_minus_CALT": [
+    -1.73,
+    -5.3,
+    2.49
+   ],
+   "wilcoxon_p_CALT": 0.53
+  }
+ },
+ "S1": {
+  "base": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 61.7,
+   "share_CALT": 83.9,
+   "share_EI": 84.5,
+   "share_IM": 85.5,
+   "share_PM": 85.9,
+   "share_PMP": 85.9,
+   "share_TSB": 85.4,
+   "share_TSBT": 86.0,
+   "pm_minus_IM": [
+    0.39,
+    -0.7,
+    1.2
+   ],
+   "wilcoxon_p_IM": 0.98,
+   "pm_minus_EI": [
+    1.39,
+    -0.2,
+    2.61
+   ],
+   "wilcoxon_p_EI": 0.0015,
+   "pm_minus_TSBT": [
+    -0.16,
+    -1.97,
+    1.09
+   ],
+   "wilcoxon_p_TSBT": 0.15,
+   "pm_minus_CALT": [
+    1.99,
+    0.26,
+    3.33
+   ],
+   "wilcoxon_p_CALT": 0.18
+  },
+  "lowmargin": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 60.1,
+   "share_CALT": 79.9,
+   "share_EI": 80.6,
+   "share_IM": 82.0,
+   "share_PM": 82.6,
+   "share_PMP": 82.6,
+   "share_TSB": 82.3,
+   "share_TSBT": 82.7,
+   "pm_minus_IM": [
+    0.6,
+    -0.65,
+    1.52
+   ],
+   "wilcoxon_p_IM": 0.89,
+   "pm_minus_EI": [
+    2.01,
+    0.24,
+    3.33
+   ],
+   "wilcoxon_p_EI": 3.8e-05,
+   "pm_minus_TSBT": [
+    -0.17,
+    -2.3,
+    1.18
+   ],
+   "wilcoxon_p_TSBT": 0.25,
+   "pm_minus_CALT": [
+    2.67,
+    0.81,
+    4.15
+   ],
+   "wilcoxon_p_CALT": 0.1
+  },
+  "highmargin": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 62.8,
+   "share_CALT": 86.2,
+   "share_EI": 86.9,
+   "share_IM": 87.7,
+   "share_PM": 88.0,
+   "share_PMP": 88.0,
+   "share_TSB": 87.5,
+   "share_TSBT": 88.3,
+   "pm_minus_IM": [
+    0.25,
+    -0.73,
+    0.99
+   ],
+   "wilcoxon_p_IM": 0.75,
+   "pm_minus_EI": [
+    1.07,
+    -0.37,
+    2.17
+   ],
+   "wilcoxon_p_EI": 0.019,
+   "pm_minus_TSBT": [
+    -0.27,
+    -1.88,
+    0.94
+   ],
+   "wilcoxon_p_TSBT": 0.011,
+   "pm_minus_CALT": [
+    1.82,
+    0.21,
+    3.08
+   ],
+   "wilcoxon_p_CALT": 0.19
+  },
+  "nosalvage": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 61.0,
+   "share_CALT": 81.5,
+   "share_EI": 82.3,
+   "share_IM": 83.6,
+   "share_PM": 84.2,
+   "share_PMP": 84.2,
+   "share_TSB": 83.6,
+   "share_TSBT": 84.2,
+   "pm_minus_IM": [
+    0.52,
+    -0.67,
+    1.38
+   ],
+   "wilcoxon_p_IM": 0.94,
+   "pm_minus_EI": [
+    1.85,
+    0.13,
+    3.16
+   ],
+   "wilcoxon_p_EI": 4.1e-05,
+   "pm_minus_TSBT": [
+    -0.0,
+    -1.93,
+    1.2
+   ],
+   "wilcoxon_p_TSBT": 0.35,
+   "pm_minus_CALT": [
+    2.63,
+    0.8,
+    4.03
+   ],
+   "wilcoxon_p_CALT": 0.14
+  },
+  "lead1": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 45.4,
+   "share_CALT": 59.9,
+   "share_EI": 60.8,
+   "share_IM": 60.5,
+   "share_PM": 58.4,
+   "share_PMP": 58.4,
+   "share_TSB": 55.6,
+   "share_TSBT": 58.6,
+   "pm_minus_IM": [
+    -2.13,
+    -2.98,
+    -1.03
+   ],
+   "wilcoxon_p_IM": 0.00026,
+   "pm_minus_EI": [
+    -2.35,
+    -3.45,
+    -0.8
+   ],
+   "wilcoxon_p_EI": 0.0092,
+   "pm_minus_TSBT": [
+    -0.23,
+    -1.9,
+    1.97
+   ],
+   "wilcoxon_p_TSBT": 0.43,
+   "pm_minus_CALT": [
+    -1.49,
+    -2.84,
+    0.24
+   ],
+   "wilcoxon_p_CALT": 0.00024
+  },
+  "lead1aware": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 45.4,
+   "share_CALT": 59.9,
+   "share_EI": 75.8,
+   "share_IM": 77.0,
+   "share_PM": 76.5,
+   "share_PMP": 76.5,
+   "share_TSB": 76.0,
+   "share_TSBT": 76.5,
+   "pm_minus_IM": [
+    -0.49,
+    -1.01,
+    0.08
+   ],
+   "wilcoxon_p_IM": 0.75,
+   "pm_minus_EI": [
+    0.71,
+    0.05,
+    1.28
+   ],
+   "wilcoxon_p_EI": 0.00056,
+   "pm_minus_TSBT": [
+    0.07,
+    -1.05,
+    1.0
+   ],
+   "wilcoxon_p_TSBT": 0.031,
+   "pm_minus_CALT": [
+    16.64,
+    13.38,
+    18.64
+   ],
+   "wilcoxon_p_CALT": 8.2e-14
+  },
+  "daily": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 64.5,
+   "share_CALT": 89.7,
+   "share_EI": 89.7,
+   "share_IM": 88.7,
+   "share_PM": 89.0,
+   "share_TSB": 91.9,
+   "share_TSBT": 92.5,
+   "pm_minus_IM": [
+    0.29,
+    -0.23,
+    0.72
+   ],
+   "wilcoxon_p_IM": 0.17,
+   "pm_minus_EI": [
+    -0.76,
+    -1.06,
+    -0.45
+   ],
+   "wilcoxon_p_EI": 0.022,
+   "pm_minus_TSBT": [
+    -3.5,
+    -4.99,
+    -2.4
+   ],
+   "wilcoxon_p_TSBT": 4.8e-14,
+   "pm_minus_CALT": [
+    -0.72,
+    -1.1,
+    -0.34
+   ],
+   "wilcoxon_p_CALT": 0.012
+  },
+  "dailyperish": {
+   "seasons": 137,
+   "items": 76,
+   "share_CAL": 19.2,
+   "share_CALT": 21.3,
+   "share_EI": 22.1,
+   "share_IM": 19.7,
+   "share_PM": 19.1,
+   "share_TSB": 17.0,
+   "share_TSBT": 24.5,
+   "pm_minus_IM": [
+    -0.64,
+    -1.86,
+    0.86
+   ],
+   "wilcoxon_p_IM": 0.54,
+   "pm_minus_EI": [
+    -3.04,
+    -5.82,
+    0.93
+   ],
+   "wilcoxon_p_EI": 0.42,
+   "pm_minus_TSBT": [
+    -5.36,
+    -9.71,
+    1.18
+   ],
+   "wilcoxon_p_TSBT": 0.35,
+   "pm_minus_CALT": [
+    -2.21,
+    -5.61,
+    1.53
+   ],
+   "wilcoxon_p_CALT": 0.27
+  }
+ },
+ "S2": {
+  "base": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 63.9,
+   "share_CALT": 85.4,
+   "share_EI": 85.8,
+   "share_IM": 87.0,
+   "share_PM": 87.4,
+   "share_PMP": 87.4,
+   "share_TSB": 86.8,
+   "share_TSBT": 87.0,
+   "pm_minus_IM": [
+    0.46,
+    -0.77,
+    1.34
+   ],
+   "wilcoxon_p_IM": 0.78,
+   "pm_minus_EI": [
+    1.65,
+    -0.11,
+    2.93
+   ],
+   "wilcoxon_p_EI": 0.00067,
+   "pm_minus_TSBT": [
+    0.38,
+    -1.62,
+    1.6
+   ],
+   "wilcoxon_p_TSBT": 0.76,
+   "pm_minus_CALT": [
+    1.99,
+    0.14,
+    3.38
+   ],
+   "wilcoxon_p_CALT": 0.19
+  },
+  "lowmargin": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 62.2,
+   "share_CALT": 81.4,
+   "share_EI": 81.7,
+   "share_IM": 83.4,
+   "share_PM": 84.0,
+   "share_PMP": 84.0,
+   "share_TSB": 83.5,
+   "share_TSBT": 83.7,
+   "pm_minus_IM": [
+    0.69,
+    -0.75,
+    1.69
+   ],
+   "wilcoxon_p_IM": 0.71,
+   "pm_minus_EI": [
+    2.32,
+    0.37,
+    3.69
+   ],
+   "wilcoxon_p_EI": 4.9e-05,
+   "pm_minus_TSBT": [
+    0.39,
+    -1.99,
+    1.72
+   ],
+   "wilcoxon_p_TSBT": 0.92,
+   "pm_minus_CALT": [
+    2.66,
+    0.62,
+    4.17
+   ],
+   "wilcoxon_p_CALT": 0.15
+  },
+  "highmargin": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 65.1,
+   "share_CALT": 87.9,
+   "share_EI": 88.3,
+   "share_IM": 89.3,
+   "share_PM": 89.6,
+   "share_PMP": 89.6,
+   "share_TSB": 88.9,
+   "share_TSBT": 89.4,
+   "pm_minus_IM": [
+    0.31,
+    -0.81,
+    1.11
+   ],
+   "wilcoxon_p_IM": 0.95,
+   "pm_minus_EI": [
+    1.27,
+    -0.36,
+    2.47
+   ],
+   "wilcoxon_p_EI": 0.011,
+   "pm_minus_TSBT": [
+    0.18,
+    -1.56,
+    1.38
+   ],
+   "wilcoxon_p_TSBT": 0.11,
+   "pm_minus_CALT": [
+    1.73,
+    -0.0,
+    3.04
+   ],
+   "wilcoxon_p_CALT": 0.33
+  },
+  "nosalvage": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 63.1,
+   "share_CALT": 83.0,
+   "share_EI": 83.5,
+   "share_IM": 85.0,
+   "share_PM": 85.6,
+   "share_PMP": 85.6,
+   "share_TSB": 84.9,
+   "share_TSBT": 85.1,
+   "pm_minus_IM": [
+    0.6,
+    -0.76,
+    1.55
+   ],
+   "wilcoxon_p_IM": 0.8,
+   "pm_minus_EI": [
+    2.14,
+    0.23,
+    3.51
+   ],
+   "wilcoxon_p_EI": 5.7e-05,
+   "pm_minus_TSBT": [
+    0.5,
+    -1.78,
+    1.73
+   ],
+   "wilcoxon_p_TSBT": 0.83,
+   "pm_minus_CALT": [
+    2.57,
+    0.55,
+    4.03
+   ],
+   "wilcoxon_p_CALT": 0.2
+  },
+  "lead1": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 46.7,
+   "share_CALT": 60.8,
+   "share_EI": 61.4,
+   "share_IM": 61.2,
+   "share_PM": 58.9,
+   "share_PMP": 58.9,
+   "share_TSB": 56.3,
+   "share_TSBT": 59.1,
+   "pm_minus_IM": [
+    -2.38,
+    -3.25,
+    -1.22
+   ],
+   "wilcoxon_p_IM": 0.0012,
+   "pm_minus_EI": [
+    -2.57,
+    -3.81,
+    -0.79
+   ],
+   "wilcoxon_p_EI": 0.027,
+   "pm_minus_TSBT": [
+    -0.2,
+    -2.06,
+    2.49
+   ],
+   "wilcoxon_p_TSBT": 0.26,
+   "pm_minus_CALT": [
+    -1.89,
+    -3.17,
+    -0.11
+   ],
+   "wilcoxon_p_CALT": 0.00035
+  },
+  "lead1aware": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 46.7,
+   "share_CALT": 60.8,
+   "share_EI": 76.6,
+   "share_IM": 78.0,
+   "share_PM": 77.5,
+   "share_PMP": 77.5,
+   "share_TSB": 77.0,
+   "share_TSBT": 77.5,
+   "pm_minus_IM": [
+    -0.55,
+    -1.12,
+    0.15
+   ],
+   "wilcoxon_p_IM": 0.92,
+   "pm_minus_EI": [
+    0.85,
+    0.12,
+    1.48
+   ],
+   "wilcoxon_p_EI": 0.00019,
+   "pm_minus_TSBT": [
+    0.02,
+    -1.29,
+    1.1
+   ],
+   "wilcoxon_p_TSBT": 0.016,
+   "pm_minus_CALT": [
+    16.73,
+    12.33,
+    18.77
+   ],
+   "wilcoxon_p_CALT": 3.4e-11
+  },
+  "daily": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 67.3,
+   "share_CALT": 91.0,
+   "share_EI": 91.1,
+   "share_IM": 90.0,
+   "share_PM": 90.3,
+   "share_TSB": 92.8,
+   "share_TSBT": 93.0,
+   "pm_minus_IM": [
+    0.37,
+    -0.19,
+    0.85
+   ],
+   "wilcoxon_p_IM": 0.52,
+   "pm_minus_EI": [
+    -0.72,
+    -1.07,
+    -0.37
+   ],
+   "wilcoxon_p_EI": 0.2,
+   "pm_minus_TSBT": [
+    -2.69,
+    -3.2,
+    -1.9
+   ],
+   "wilcoxon_p_TSBT": 3.5e-12,
+   "pm_minus_CALT": [
+    -0.66,
+    -1.02,
+    -0.25
+   ],
+   "wilcoxon_p_CALT": 0.061
+  },
+  "dailyperish": {
+   "seasons": 118,
+   "items": 65,
+   "share_CAL": 21.1,
+   "share_CALT": 23.1,
+   "share_EI": 24.3,
+   "share_IM": 21.6,
+   "share_PM": 21.2,
+   "share_TSB": 18.9,
+   "share_TSBT": 26.9,
+   "pm_minus_IM": [
+    -0.42,
+    -1.83,
+    1.34
+   ],
+   "wilcoxon_p_IM": 0.2,
+   "pm_minus_EI": [
+    -3.04,
+    -6.1,
+    2.09
+   ],
+   "wilcoxon_p_EI": 0.12,
+   "pm_minus_TSBT": [
+    -5.69,
+    -10.31,
+    2.66
+   ],
+   "wilcoxon_p_TSBT": 0.13,
+   "pm_minus_CALT": [
+    -1.89,
+    -5.84,
+    2.85
+   ],
+   "wilcoxon_p_CALT": 0.88
+  }
+ }
+}

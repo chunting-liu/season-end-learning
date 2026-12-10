@@ -1,0 +1,56 @@
+{
+ "M5 weekly base": {
+  "est": 0.4,
+  "lo": -0.67,
+  "hi": 1.2,
+  "se": 0.474,
+  "mde80": 1.33,
+  "units": 77,
+  "units_needed_for_1pt": 137
+ },
+ "M5 daily carry-over": {
+  "est": 0.29,
+  "lo": -0.19,
+  "hi": 0.72,
+  "se": 0.237,
+  "mde80": 0.66,
+  "units": 77,
+  "units_needed_for_1pt": 34
+ },
+ "M5 daily perishable": {
+  "est": -0.51,
+  "lo": -1.72,
+  "hi": 1.04,
+  "se": 0.697,
+  "mde80": 1.95,
+  "units": 77,
+  "units_needed_for_1pt": 294
+ },
+ "FRN 1 pack/day": {
+  "est": -0.33,
+  "lo": -1.31,
+  "hi": 0.34,
+  "se": 0.426,
+  "mde80": 1.19,
+  "units": 13,
+  "units_needed_for_1pt": 19
+ },
+ "FRN 2 pack/day": {
+  "est": 0.34,
+  "lo": -0.14,
+  "hi": 0.68,
+  "se": 0.208,
+  "mde80": 0.58,
+  "units": 13,
+  "units_needed_for_1pt": 5
+ },
+ "FRN 4 pack/day": {
+  "est": 0.14,
+  "lo": -0.11,
+  "hi": 0.31,
+  "se": 0.111,
+  "mde80": 0.31,
+  "units": 13,
+  "units_needed_for_1pt": 2
+ }
+}

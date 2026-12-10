@@ -1,0 +1,20 @@
+\begin{table}[t!]
+\centering\small
+\caption{Exact test bed by network size (164 profitable cells). Gaps in \% of an upper bound on the optimal value, the OPT recursion on a 16{,}001-point belief grid with linear interpolation; PM, IM and IM$^*$ are evaluated exactly, PMP is the value of its restricted program on a 4{,}001-point grid. ``PM at bound'' is the share of cells in which the PM gap is at most 0.01\%; ``Certified'' the share passing both tests of Theorem~\ref{thm:certificate}; $\Prob(\FA)=b^*\Prob(T\le H)$ is the exact probability that the network (PM) or a store (IM, mean over stores) stops stocking for good while the season is live; ``IM$>$PM'' is the number of cells in which isolated myopic stocking earns more than pooled myopic stocking.}\label{tab:e1}
+\begin{tabularx}{\textwidth}{@{}rrRRRRRRRRR@{}}
+\toprule
+& & \multicolumn{4}{c}{Gap to upper bound (\%)} & PM at & Certified & \multicolumn{2}{c}{$\Prob(\FA)$} & IM$>$PM\\
+\cmidrule(lr){3-6}\cmidrule(lr){9-10}
+$N$ & Cells & PM & PMP & IM & IM$^*$ & bound (\%) & (\%) & PM & IM & (cells)\\
+\midrule
+1 & 14 & 11.8 & 0.0 & 11.8 & 0.0 & 7 & 0 & 0.37 & 0.37 & 0\\
+2 & 30 & 12.7 & 0.8 & 18.8 & 7.7 & 7 & 0 & 0.30 & 0.44 & 7\\
+3 & 30 & 9.4 & 0.6 & 24.2 & 13.9 & 13 & 7 & 0.23 & 0.43 & 4\\
+4 & 30 & 9.4 & 0.9 & 27.4 & 17.6 & 33 & 30 & 0.20 & 0.42 & 5\\
+6 & 30 & 5.0 & 1.1 & 31.0 & 21.3 & 53 & 50 & 0.11 & 0.43 & 0\\
+8 & 30 & 3.1 & 0.3 & 32.2 & 22.9 & 70 & 67 & 0.08 & 0.42 & 0\\
+\midrule
+All & 164 & 8.3 & 0.7 & 25.5 & 15.2 & 33 & 28 & 0.20 & 0.42 & 16\\
+\bottomrule
+\end{tabularx}
+\end{table}

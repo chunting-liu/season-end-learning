@@ -1,0 +1,8 @@
+{
+ "rows": 7869549,
+ "series": 22939,
+ "share_days_any_stockout": 0.48195862304180326,
+ "share_days_stockout_ge8h": 0.19293430919611784,
+ "share_zero_sale_days_with_stockout": 0.8827385948067226,
+ "share_zero_sale_days": 0.054657897167931735
+}

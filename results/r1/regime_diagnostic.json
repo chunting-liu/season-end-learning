@@ -1,0 +1,14 @@
+{
+ "daily": {
+  "median_Lambda_plus": 7.976648351648351,
+  "share_Lambda_plus_gt6": 0.5894039735099338,
+  "median_store_bstar": 0.7998712771336157,
+  "n": 151
+ },
+ "weekly": {
+  "median_Lambda_plus": 67.73863636363637,
+  "share_Lambda_plus_gt6": 1.0,
+  "median_store_bstar": 0.02825764064905249,
+  "n": 151
+ }
+}

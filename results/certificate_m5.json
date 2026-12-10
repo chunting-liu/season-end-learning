@@ -1,0 +1,9108 @@
+{
+ "summary": {
+  "weekly_h0.75": {
+   "n": 151,
+   "share_a": 1.0,
+   "share_b": 1.0,
+   "share_trivial": 0.0,
+   "share_b_nontrivial": 1.0
+  },
+  "daily_h0.75": {
+   "n": 151,
+   "share_a": 0.5960264900662252,
+   "share_b": 0.4768211920529801,
+   "share_trivial": 0.11920529801324503,
+   "share_b_nontrivial": 0.36423841059602646
+  },
+  "weekly": {
+   "n": 151,
+   "share_a": 1.0,
+   "share_b": 1.0,
+   "share_trivial": 0.0,
+   "share_b_nontrivial": 1.0
+  },
+  "daily": {
+   "n": 151,
+   "share_a": 0.6158940397350994,
+   "share_b": 0.4900662251655629,
+   "share_trivial": 0.11920529801324503,
+   "share_b_nontrivial": 0.37748344370860926
+  },
+  "weekly_h1.25": {
+   "n": 151,
+   "share_a": 1.0,
+   "share_b": 1.0,
+   "share_trivial": 0.0,
+   "share_b_nontrivial": 1.0
+  },
+  "daily_h1.25": {
+   "n": 151,
+   "share_a": 0.6357615894039735,
+   "share_b": 0.4966887417218543,
+   "share_trivial": 0.11920529801324503,
+   "share_b_nontrivial": 0.3841059602649007
+  }
+ },
+ "rows": [
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_005",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_011",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_044",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_055",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_073",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_075",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_090",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_103",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_104",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_114",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_116",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_123",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_127",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_180",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_206",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_1_217",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "FOODS_2_317",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_2_368",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_027",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_095",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_124",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_187",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_464",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_497",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_511",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_541",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_635",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_685",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_702",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_783",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "FOODS_3_808",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_099",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_1_226",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_002",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_007",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_028",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_069",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_085",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_100",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_105",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_122",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_122",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOBBIES_2_148",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOBBIES_2_148",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_015",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_033",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_059",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_1_063",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_119",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_136",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_145",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_157",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_189",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_210",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_224",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_297",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_323",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_325",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_410",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_1_533",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_022",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_051",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 4,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 4,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_083",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_093",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_108",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_115",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_125",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_162",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 4,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 4,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_357",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_384",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_416",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 0,
+   "trivial": true,
+   "item": "HOUSEHOLD_2_420",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_423",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_449",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 3,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_482",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2014,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 2,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 0.75
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.0
+  },
+  {
+   "a": true,
+   "b": true,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "weekly",
+   "hazard_mult": 1.25
+  },
+  {
+   "a": false,
+   "b": false,
+   "nstar": 1,
+   "trivial": false,
+   "item": "HOUSEHOLD_2_495",
+   "year": 2015,
+   "gran": "daily",
+   "hazard_mult": 1.25
+  }
+ ]
+}
